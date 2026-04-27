@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 3,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "public_suffix_list.dat",
+      "gost12": "186ecdb197f6b1b797e40275ed65bdf0201a194534ab26c70b51bb118446db6d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "public_suffix_list.dat",
+      "remote_url": "https://publicsuffix.org/list/public_suffix_list.dat",
+      "sha256": "b69315c085d53972724b8f2df111ffc329b0c84fe0a47d62c8c91655cc774a38",
+      "size": 318581,
+      "token": "https://publicsuffix.org/list/public_suffix_list.dat",
+      "wanted": "public_suffix_list.dat"
+    },
+    {
+      "dst_name": "index.txt",
+      "gost12": "030d087006a490590bb2d8f897b14f057ffd4b95ffbbda907772e2bcef54494b",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "index.txt",
+      "remote_url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "size": 16726,
+      "token": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+      "wanted": "index.txt"
+    },
+    {
+      "dst_name": "test_psl.txt",
+      "gost12": "dcd30f14a01fa51747487b87ea72c57d5e6fd5040668aed431be7c2870fe9a88",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "test_psl.txt",
+      "remote_url": "https://github.com/publicsuffix/list/raw/main/tests/test_psl.txt",
+      "sha256": "8f50ad958916d6a8f79fba2363501475571acce752757f9126fe9d2f17dd920d",
+      "size": 4308,
+      "token": "https://github.com/publicsuffix/list/raw/main/tests/test_psl.txt",
+      "wanted": "test_psl.txt"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "publicsuffix-list",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "20250116-1",
+    "name": "publicsuffix-list",
+    "release": "1",
+    "version": "20250116"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "publicsuffix-list.spec",
+    "gost12": "46d43266a62beb8fa7cb835fad585fecbac56d3a368033b11e8e4ce3f64e3704",
+    "preprocessed_sha256": "95f906b1bec0414f0b4103470a0e7d726f8ce7fdeef6415faeefd77791b63c05",
+    "sha256": "b3f82bfbcb55a65cbc521bcd21a407e7606e418bb131aec526e502f198e01bb6"
+  }
+}

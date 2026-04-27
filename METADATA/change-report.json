@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "publicsuffix-list",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "20250116-1",
+        "old": "20250116-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "publicsuffix-list",
+        "old": "publicsuffix-list"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "20250116",
+        "old": "20250116"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "index.txt",
+        "public_suffix_list.dat",
+        "test_psl.txt"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b3f82bfbcb55a65cbc521bcd21a407e7606e418bb131aec526e502f198e01bb6",
+      "exists_in_core": true,
+      "new_sha256": "b3f82bfbcb55a65cbc521bcd21a407e7606e418bb131aec526e502f198e01bb6",
+      "old_lock_sha256": "b3f82bfbcb55a65cbc521bcd21a407e7606e418bb131aec526e502f198e01bb6"
+    },
+    "spec_file": "publicsuffix-list.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "publicsuffix-list",
+  "run_id": "20260427T175349Z"
+}

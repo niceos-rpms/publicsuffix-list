@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://publicsuffix.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ],
+      "name": "publicsuffix-list",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "publicsuffix-list"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20250116-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b3f82bfbcb55a65cbc521bcd21a407e7606e418bb131aec526e502f198e01bb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2b3f46658d3d2902af0fe17d5b4b123bca1645af649559d1cea93fdd7b8ac330"
+        }
+      ],
+      "purl": "pkg:rpm/publicsuffix-list@20250116-1",
+      "type": "library",
+      "version": "20250116-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b69315c085d53972724b8f2df111ffc329b0c84fe0a47d62c8c91655cc774a38"
+        }
+      ],
+      "name": "public_suffix_list.dat",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://publicsuffix.org/list/public_suffix_list.dat"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "public_suffix_list.dat"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+        }
+      ],
+      "name": "index.txt",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.mozilla.org/media/MPL/2.0/index.txt"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "index.txt"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8f50ad958916d6a8f79fba2363501475571acce752757f9126fe9d2f17dd920d"
+        }
+      ],
+      "name": "test_psl.txt",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/publicsuffix/list/raw/main/tests/test_psl.txt"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "test_psl.txt"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://publicsuffix.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ],
+      "name": "publicsuffix-list",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "publicsuffix-list"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20250116-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b3f82bfbcb55a65cbc521bcd21a407e7606e418bb131aec526e502f198e01bb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2b3f46658d3d2902af0fe17d5b4b123bca1645af649559d1cea93fdd7b8ac330"
+        }
+      ],
+      "purl": "pkg:rpm/publicsuffix-list@20250116-1",
+      "type": "library",
+      "version": "20250116-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
